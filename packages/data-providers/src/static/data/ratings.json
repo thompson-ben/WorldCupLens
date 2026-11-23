@@ -1,19 +1,31 @@
 {
-  "generatedAt": "2026-11-16T14:27:29.759Z",
-  "ratingDate": "2026-10-06",
+  "generatedAt": "2026-11-23T17:00:50.928Z",
+  "ratingDate": "2026-11-17",
   "source": "International match results (github.com/martj42/international_results)",
   "method": "World Football Elo: K by competition (WC 60, continental finals 50, qualifiers/Nations League 40, friendlies 20), goal-difference and home-advantage adjusted.",
   "teamCount": 53,
   "teams": {
     "arg": {
       "name": "Argentina",
-      "rating": 2254,
-      "previousRating": 2183,
-      "movement": 70,
-      "formScore": 90,
+      "rating": 2237,
+      "previousRating": 2187,
+      "movement": 50,
+      "formScore": 80,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Costa Rica",
+          "score": "7-0",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Uruguay",
+          "score": "1-2",
+          "result": "L"
+        },
         {
           "date": "2026-10-06",
           "opponent": "Benin",
@@ -49,30 +61,30 @@
           "opponent": "England",
           "score": "2-1",
           "result": "W"
-        },
-        {
-          "date": "2026-07-11",
-          "opponent": "Switzerland",
-          "score": "3-1",
-          "result": "W"
-        },
-        {
-          "date": "2026-07-07",
-          "opponent": "Egypt",
-          "score": "3-2",
-          "result": "W"
         }
       ]
     },
     "fra": {
       "name": "France",
-      "rating": 2176,
-      "previousRating": 2129,
-      "movement": 48,
-      "formScore": 73,
+      "rating": 2141,
+      "previousRating": 2122,
+      "movement": 19,
+      "formScore": 63,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-05",
+      "lastMatchDate": "2026-11-15",
       "recent": [
+        {
+          "date": "2026-11-15",
+          "opponent": "Turkey",
+          "score": "2-1",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-12",
+          "opponent": "Italy",
+          "score": "1-3",
+          "result": "L"
+        },
         {
           "date": "2026-10-05",
           "opponent": "Belgium",
@@ -108,30 +120,30 @@
           "opponent": "Spain",
           "score": "0-2",
           "result": "L"
-        },
-        {
-          "date": "2026-07-09",
-          "opponent": "Morocco",
-          "score": "2-0",
-          "result": "W"
-        },
-        {
-          "date": "2026-07-04",
-          "opponent": "Paraguay",
-          "score": "1-0",
-          "result": "W"
         }
       ]
     },
     "esp": {
       "name": "Spain",
-      "rating": 2357,
-      "previousRating": 2242,
-      "movement": 115,
-      "formScore": 100,
+      "rating": 2328,
+      "previousRating": 2251,
+      "movement": 77,
+      "formScore": 90,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-15",
       "recent": [
+        {
+          "date": "2026-11-15",
+          "opponent": "England",
+          "score": "2-3",
+          "result": "L"
+        },
+        {
+          "date": "2026-11-12",
+          "opponent": "Czech Republic",
+          "score": "2-0",
+          "result": "W"
+        },
         {
           "date": "2026-10-06",
           "opponent": "Croatia",
@@ -167,30 +179,30 @@
           "opponent": "France",
           "score": "2-0",
           "result": "W"
-        },
-        {
-          "date": "2026-07-10",
-          "opponent": "Belgium",
-          "score": "2-1",
-          "result": "W"
-        },
-        {
-          "date": "2026-07-06",
-          "opponent": "Portugal",
-          "score": "1-0",
-          "result": "W"
         }
       ]
     },
     "eng": {
       "name": "England",
-      "rating": 2220,
-      "previousRating": 2083,
-      "movement": 136,
+      "rating": 2255,
+      "previousRating": 2106,
+      "movement": 149,
       "formScore": 80,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-15",
       "recent": [
+        {
+          "date": "2026-11-15",
+          "opponent": "Spain",
+          "score": "3-2",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-12",
+          "opponent": "Croatia",
+          "score": "2-1",
+          "result": "W"
+        },
         {
           "date": "2026-10-06",
           "opponent": "Czech Republic",
@@ -226,30 +238,30 @@
           "opponent": "Argentina",
           "score": "1-2",
           "result": "L"
-        },
-        {
-          "date": "2026-07-11",
-          "opponent": "Norway",
-          "score": "2-1",
-          "result": "W"
-        },
-        {
-          "date": "2026-07-05",
-          "opponent": "Mexico",
-          "score": "3-2",
-          "result": "W"
         }
       ]
     },
     "bra": {
       "name": "Brazil",
-      "rating": 2089,
-      "previousRating": 2052,
-      "movement": 37,
-      "formScore": 77,
+      "rating": 2070,
+      "previousRating": 2062,
+      "movement": 8,
+      "formScore": 67,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-03",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Singapore",
+          "score": "7-0",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-14",
+          "opponent": "Japan",
+          "score": "2-3",
+          "result": "L"
+        },
         {
           "date": "2026-10-03",
           "opponent": "India",
@@ -285,30 +297,30 @@
           "opponent": "Scotland",
           "score": "3-0",
           "result": "W"
-        },
-        {
-          "date": "2026-06-19",
-          "opponent": "Haiti",
-          "score": "3-0",
-          "result": "W"
-        },
-        {
-          "date": "2026-06-13",
-          "opponent": "Morocco",
-          "score": "1-1",
-          "result": "D"
         }
       ]
     },
     "por": {
       "name": "Portugal",
-      "rating": 2121,
-      "previousRating": 2094,
-      "movement": 28,
-      "formScore": 77,
+      "rating": 2071,
+      "previousRating": 2029,
+      "movement": 42,
+      "formScore": 73,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-04",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Wales",
+          "score": "3-2",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-14",
+          "opponent": "Denmark",
+          "score": "1-4",
+          "result": "L"
+        },
         {
           "date": "2026-10-04",
           "opponent": "Norway",
@@ -344,30 +356,30 @@
           "opponent": "Croatia",
           "score": "2-1",
           "result": "W"
-        },
-        {
-          "date": "2026-06-27",
-          "opponent": "Colombia",
-          "score": "0-0",
-          "result": "D"
-        },
-        {
-          "date": "2026-06-23",
-          "opponent": "Uzbekistan",
-          "score": "5-0",
-          "result": "W"
         }
       ]
     },
     "ned": {
       "name": "Netherlands",
-      "rating": 2048,
-      "previousRating": 2021,
-      "movement": 27,
+      "rating": 2026,
+      "previousRating": 2019,
+      "movement": 8,
       "formScore": 63,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-04",
+      "lastMatchDate": "2026-11-16",
       "recent": [
+        {
+          "date": "2026-11-16",
+          "opponent": "Germany",
+          "score": "0-5",
+          "result": "L"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Greece",
+          "score": "7-0",
+          "result": "W"
+        },
         {
           "date": "2026-10-04",
           "opponent": "Serbia",
@@ -403,30 +415,30 @@
           "opponent": "Tunisia",
           "score": "3-1",
           "result": "W"
-        },
-        {
-          "date": "2026-06-20",
-          "opponent": "Sweden",
-          "score": "5-1",
-          "result": "W"
-        },
-        {
-          "date": "2026-06-14",
-          "opponent": "Japan",
-          "score": "2-2",
-          "result": "D"
         }
       ]
     },
     "bel": {
       "name": "Belgium",
-      "rating": 2034,
-      "previousRating": 1910,
-      "movement": 124,
-      "formScore": 57,
+      "rating": 2071,
+      "previousRating": 1909,
+      "movement": 162,
+      "formScore": 70,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-05",
+      "lastMatchDate": "2026-11-15",
       "recent": [
+        {
+          "date": "2026-11-15",
+          "opponent": "Italy",
+          "score": "4-1",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-12",
+          "opponent": "Turkey",
+          "score": "2-1",
+          "result": "W"
+        },
         {
           "date": "2026-10-05",
           "opponent": "France",
@@ -462,30 +474,30 @@
           "opponent": "United States",
           "score": "4-1",
           "result": "W"
-        },
-        {
-          "date": "2026-07-01",
-          "opponent": "Senegal",
-          "score": "3-2",
-          "result": "W"
-        },
-        {
-          "date": "2026-06-26",
-          "opponent": "New Zealand",
-          "score": "5-1",
-          "result": "W"
         }
       ]
     },
     "ita": {
       "name": "Italy",
-      "rating": 1974,
-      "previousRating": 1955,
-      "movement": 19,
+      "rating": 1990,
+      "previousRating": 1920,
+      "movement": 70,
       "formScore": 67,
       "qualification": "unknown",
-      "lastMatchDate": "2026-10-05",
+      "lastMatchDate": "2026-11-15",
       "recent": [
+        {
+          "date": "2026-11-15",
+          "opponent": "Belgium",
+          "score": "1-4",
+          "result": "L"
+        },
+        {
+          "date": "2026-11-12",
+          "opponent": "France",
+          "score": "3-1",
+          "result": "W"
+        },
         {
           "date": "2026-10-05",
           "opponent": "Turkey",
@@ -521,30 +533,30 @@
           "opponent": "Luxembourg",
           "score": "1-0",
           "result": "W"
-        },
-        {
-          "date": "2026-03-31",
-          "opponent": "Bosnia and Herzegovina",
-          "score": "1-1",
-          "result": "D"
-        },
-        {
-          "date": "2026-03-26",
-          "opponent": "Northern Ireland",
-          "score": "2-0",
-          "result": "W"
         }
       ]
     },
     "ger": {
       "name": "Germany",
-      "rating": 1974,
-      "previousRating": 1951,
-      "movement": 23,
+      "rating": 2030,
+      "previousRating": 1969,
+      "movement": 61,
       "formScore": 60,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-04",
+      "lastMatchDate": "2026-11-16",
       "recent": [
+        {
+          "date": "2026-11-16",
+          "opponent": "Netherlands",
+          "score": "5-0",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Serbia",
+          "score": "3-1",
+          "result": "W"
+        },
         {
           "date": "2026-10-04",
           "opponent": "Greece",
@@ -580,30 +592,30 @@
           "opponent": "Ecuador",
           "score": "1-2",
           "result": "L"
-        },
-        {
-          "date": "2026-06-20",
-          "opponent": "Ivory Coast",
-          "score": "2-1",
-          "result": "W"
-        },
-        {
-          "date": "2026-06-14",
-          "opponent": "Curaçao",
-          "score": "7-1",
-          "result": "W"
         }
       ]
     },
     "cro": {
       "name": "Croatia",
-      "rating": 1924,
-      "previousRating": 1988,
-      "movement": -64,
+      "rating": 1926,
+      "previousRating": 1985,
+      "movement": -59,
       "formScore": 40,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-15",
       "recent": [
+        {
+          "date": "2026-11-15",
+          "opponent": "Czech Republic",
+          "score": "2-1",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-12",
+          "opponent": "England",
+          "score": "1-2",
+          "result": "L"
+        },
         {
           "date": "2026-10-06",
           "opponent": "Spain",
@@ -639,30 +651,30 @@
           "opponent": "Ghana",
           "score": "2-1",
           "result": "W"
-        },
-        {
-          "date": "2026-06-23",
-          "opponent": "Panama",
-          "score": "1-0",
-          "result": "W"
-        },
-        {
-          "date": "2026-06-17",
-          "opponent": "England",
-          "score": "2-4",
-          "result": "L"
         }
       ]
     },
     "uru": {
       "name": "Uruguay",
-      "rating": 1946,
-      "previousRating": 1988,
-      "movement": -42,
-      "formScore": 47,
+      "rating": 1968,
+      "previousRating": 1996,
+      "movement": -29,
+      "formScore": 53,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Dominican Republic",
+          "score": "5-0",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Argentina",
+          "score": "2-1",
+          "result": "W"
+        },
         {
           "date": "2026-10-06",
           "opponent": "India",
@@ -698,30 +710,30 @@
           "opponent": "Algeria",
           "score": "0-0",
           "result": "D"
-        },
-        {
-          "date": "2026-03-27",
-          "opponent": "England",
-          "score": "1-1",
-          "result": "D"
-        },
-        {
-          "date": "2025-11-18",
-          "opponent": "United States",
-          "score": "1-5",
-          "result": "L"
         }
       ]
     },
     "col": {
       "name": "Colombia",
-      "rating": 2075,
-      "previousRating": 2060,
-      "movement": 15,
-      "formScore": 70,
+      "rating": 2073,
+      "previousRating": 2072,
+      "movement": 1,
+      "formScore": 63,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Chile",
+          "score": "0-0",
+          "result": "D"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Chile",
+          "score": "1-0",
+          "result": "W"
+        },
         {
           "date": "2026-10-06",
           "opponent": "Peru",
@@ -757,30 +769,30 @@
           "opponent": "Portugal",
           "score": "0-0",
           "result": "D"
-        },
-        {
-          "date": "2026-06-23",
-          "opponent": "DR Congo",
-          "score": "1-0",
-          "result": "W"
-        },
-        {
-          "date": "2026-06-17",
-          "opponent": "Uzbekistan",
-          "score": "3-1",
-          "result": "W"
         }
       ]
     },
     "mar": {
       "name": "Morocco",
-      "rating": 2025,
-      "previousRating": 1926,
-      "movement": 99,
-      "formScore": 63,
+      "rating": 2028,
+      "previousRating": 1930,
+      "movement": 98,
+      "formScore": 77,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-04",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Niger",
+          "score": "1-0",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Niger",
+          "score": "5-1",
+          "result": "W"
+        },
         {
           "date": "2026-10-04",
           "opponent": "Mali",
@@ -816,30 +828,30 @@
           "opponent": "Netherlands",
           "score": "1-1",
           "result": "D"
-        },
-        {
-          "date": "2026-06-24",
-          "opponent": "Haiti",
-          "score": "4-2",
-          "result": "W"
-        },
-        {
-          "date": "2026-06-19",
-          "opponent": "Scotland",
-          "score": "1-0",
-          "result": "W"
         }
       ]
     },
     "usa": {
       "name": "United States",
-      "rating": 1886,
-      "previousRating": 1811,
+      "rating": 1909,
+      "previousRating": 1835,
       "movement": 75,
-      "formScore": 70,
+      "formScore": 80,
       "qualification": "host",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Haiti",
+          "score": "2-0",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-14",
+          "opponent": "Haiti",
+          "score": "6-0",
+          "result": "W"
+        },
         {
           "date": "2026-10-06",
           "opponent": "Canada",
@@ -875,30 +887,30 @@
           "opponent": "Bosnia and Herzegovina",
           "score": "2-0",
           "result": "W"
-        },
-        {
-          "date": "2026-06-25",
-          "opponent": "Turkey",
-          "score": "2-3",
-          "result": "L"
-        },
-        {
-          "date": "2026-06-19",
-          "opponent": "Australia",
-          "score": "2-0",
-          "result": "W"
         }
       ]
     },
     "mex": {
       "name": "Mexico",
-      "rating": 1967,
-      "previousRating": 1973,
-      "movement": -6,
-      "formScore": 57,
+      "rating": 1943,
+      "previousRating": 1956,
+      "movement": -14,
+      "formScore": 47,
       "qualification": "host",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Jamaica",
+          "score": "1-0",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-14",
+          "opponent": "Jamaica",
+          "score": "2-3",
+          "result": "L"
+        },
         {
           "date": "2026-10-06",
           "opponent": "Chile",
@@ -934,30 +946,30 @@
           "opponent": "Ecuador",
           "score": "2-0",
           "result": "W"
-        },
-        {
-          "date": "2026-06-24",
-          "opponent": "Czech Republic",
-          "score": "3-0",
-          "result": "W"
-        },
-        {
-          "date": "2026-06-18",
-          "opponent": "South Korea",
-          "score": "1-0",
-          "result": "W"
         }
       ]
     },
     "sui": {
       "name": "Switzerland",
-      "rating": 2050,
-      "previousRating": 1936,
-      "movement": 114,
+      "rating": 2049,
+      "previousRating": 1966,
+      "movement": 83,
       "formScore": 77,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-16",
       "recent": [
+        {
+          "date": "2026-11-16",
+          "opponent": "Scotland",
+          "score": "4-0",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Slovenia",
+          "score": "0-0",
+          "result": "D"
+        },
         {
           "date": "2026-10-06",
           "opponent": "North Macedonia",
@@ -993,30 +1005,30 @@
           "opponent": "Colombia",
           "score": "0-0",
           "result": "D"
-        },
-        {
-          "date": "2026-07-02",
-          "opponent": "Algeria",
-          "score": "2-0",
-          "result": "W"
-        },
-        {
-          "date": "2026-06-24",
-          "opponent": "Canada",
-          "score": "2-1",
-          "result": "W"
         }
       ]
     },
     "den": {
       "name": "Denmark",
-      "rating": 1922,
-      "previousRating": 1956,
-      "movement": -34,
-      "formScore": 50,
+      "rating": 1955,
+      "previousRating": 1957,
+      "movement": -1,
+      "formScore": 57,
       "qualification": "unknown",
-      "lastMatchDate": "2026-10-04",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Norway",
+          "score": "2-3",
+          "result": "L"
+        },
+        {
+          "date": "2026-11-14",
+          "opponent": "Portugal",
+          "score": "4-1",
+          "result": "W"
+        },
         {
           "date": "2026-10-04",
           "opponent": "Wales",
@@ -1052,30 +1064,30 @@
           "opponent": "DR Congo",
           "score": "0-0",
           "result": "D"
-        },
-        {
-          "date": "2026-03-31",
-          "opponent": "Czech Republic",
-          "score": "2-2",
-          "result": "D"
-        },
-        {
-          "date": "2026-03-26",
-          "opponent": "North Macedonia",
-          "score": "4-0",
-          "result": "W"
         }
       ]
     },
     "jpn": {
       "name": "Japan",
-      "rating": 1975,
-      "previousRating": 1944,
-      "movement": 31,
-      "formScore": 70,
+      "rating": 1977,
+      "previousRating": 1960,
+      "movement": 17,
+      "formScore": 60,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-05",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Paraguay",
+          "score": "1-2",
+          "result": "L"
+        },
+        {
+          "date": "2026-11-14",
+          "opponent": "Brazil",
+          "score": "3-2",
+          "result": "W"
+        },
         {
           "date": "2026-10-05",
           "opponent": "New Zealand",
@@ -1111,30 +1123,30 @@
           "opponent": "Tunisia",
           "score": "4-0",
           "result": "W"
-        },
-        {
-          "date": "2026-06-14",
-          "opponent": "Netherlands",
-          "score": "2-2",
-          "result": "D"
-        },
-        {
-          "date": "2026-05-31",
-          "opponent": "Iceland",
-          "score": "1-0",
-          "result": "W"
         }
       ]
     },
     "sen": {
       "name": "Senegal",
-      "rating": 1873,
-      "previousRating": 1916,
-      "movement": -43,
-      "formScore": 47,
+      "rating": 1883,
+      "previousRating": 1913,
+      "movement": -31,
+      "formScore": 57,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-04",
+      "lastMatchDate": "2026-11-16",
       "recent": [
+        {
+          "date": "2026-11-16",
+          "opponent": "Sudan",
+          "score": "4-2",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-12",
+          "opponent": "Sudan",
+          "score": "4-1",
+          "result": "W"
+        },
         {
           "date": "2026-10-04",
           "opponent": "Comoros",
@@ -1170,30 +1182,24 @@
           "opponent": "Norway",
           "score": "2-3",
           "result": "L"
-        },
-        {
-          "date": "2026-06-16",
-          "opponent": "France",
-          "score": "1-3",
-          "result": "L"
-        },
-        {
-          "date": "2026-06-09",
-          "opponent": "Saudi Arabia",
-          "score": "0-0",
-          "result": "D"
         }
       ]
     },
     "per": {
       "name": "Peru",
-      "rating": 1757,
-      "previousRating": 1790,
-      "movement": -32,
-      "formScore": 20,
+      "rating": 1766,
+      "previousRating": 1787,
+      "movement": -21,
+      "formScore": 27,
       "qualification": "unknown",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-13",
       "recent": [
+        {
+          "date": "2026-11-13",
+          "opponent": "Bolivia",
+          "score": "2-0",
+          "result": "W"
+        },
         {
           "date": "2026-10-06",
           "opponent": "Colombia",
@@ -1235,24 +1241,30 @@
           "opponent": "Honduras",
           "score": "2-2",
           "result": "D"
-        },
-        {
-          "date": "2026-03-28",
-          "opponent": "Senegal",
-          "score": "0-2",
-          "result": "L"
         }
       ]
     },
     "kor": {
       "name": "South Korea",
-      "rating": 1845,
-      "previousRating": 1903,
-      "movement": -57,
+      "rating": 1838,
+      "previousRating": 1905,
+      "movement": -67,
       "formScore": 53,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Qatar",
+          "score": "1-0",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Saudi Arabia",
+          "score": "2-3",
+          "result": "L"
+        },
         {
           "date": "2026-10-06",
           "opponent": "Uzbekistan",
@@ -1288,30 +1300,30 @@
           "opponent": "Mexico",
           "score": "0-1",
           "result": "L"
-        },
-        {
-          "date": "2026-06-11",
-          "opponent": "Czech Republic",
-          "score": "2-1",
-          "result": "W"
-        },
-        {
-          "date": "2026-06-03",
-          "opponent": "El Salvador",
-          "score": "1-0",
-          "result": "W"
         }
       ]
     },
     "ecu": {
       "name": "Ecuador",
-      "rating": 1944,
-      "previousRating": 2017,
-      "movement": -73,
-      "formScore": 43,
+      "rating": 1952,
+      "previousRating": 2015,
+      "movement": -63,
+      "formScore": 50,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-05",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Bolivia",
+          "score": "2-0",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Costa Rica",
+          "score": "2-0",
+          "result": "W"
+        },
         {
           "date": "2026-10-05",
           "opponent": "Panama",
@@ -1347,30 +1359,30 @@
           "opponent": "Curaçao",
           "score": "0-0",
           "result": "D"
-        },
-        {
-          "date": "2026-06-14",
-          "opponent": "Ivory Coast",
-          "score": "0-1",
-          "result": "L"
-        },
-        {
-          "date": "2026-06-07",
-          "opponent": "Guatemala",
-          "score": "3-0",
-          "result": "W"
         }
       ]
     },
     "pol": {
       "name": "Poland",
-      "rating": 1749,
-      "previousRating": 1768,
-      "movement": -19,
-      "formScore": 40,
+      "rating": 1730,
+      "previousRating": 1790,
+      "movement": -60,
+      "formScore": 30,
       "qualification": "unknown",
-      "lastMatchDate": "2026-10-05",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Sweden",
+          "score": "1-1",
+          "result": "D"
+        },
+        {
+          "date": "2026-11-14",
+          "opponent": "Romania",
+          "score": "1-2",
+          "result": "L"
+        },
         {
           "date": "2026-10-05",
           "opponent": "Bosnia and Herzegovina",
@@ -1406,30 +1418,30 @@
           "opponent": "Ukraine",
           "score": "0-2",
           "result": "L"
-        },
-        {
-          "date": "2026-03-31",
-          "opponent": "Sweden",
-          "score": "2-3",
-          "result": "L"
-        },
-        {
-          "date": "2026-03-26",
-          "opponent": "Albania",
-          "score": "2-1",
-          "result": "W"
         }
       ]
     },
     "aut": {
       "name": "Austria",
-      "rating": 1908,
-      "previousRating": 1911,
-      "movement": -3,
-      "formScore": 60,
+      "rating": 1905,
+      "previousRating": 1893,
+      "movement": 12,
+      "formScore": 53,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-04",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Israel",
+          "score": "1-1",
+          "result": "D"
+        },
+        {
+          "date": "2026-11-14",
+          "opponent": "Republic of Ireland",
+          "score": "1-0",
+          "result": "W"
+        },
         {
           "date": "2026-10-04",
           "opponent": "Kosovo",
@@ -1465,30 +1477,30 @@
           "opponent": "Algeria",
           "score": "3-3",
           "result": "D"
-        },
-        {
-          "date": "2026-06-22",
-          "opponent": "Argentina",
-          "score": "0-2",
-          "result": "L"
-        },
-        {
-          "date": "2026-06-16",
-          "opponent": "Jordan",
-          "score": "3-1",
-          "result": "W"
         }
       ]
     },
     "wal": {
       "name": "Wales",
-      "rating": 1743,
-      "previousRating": 1785,
-      "movement": -43,
-      "formScore": 40,
+      "rating": 1726,
+      "previousRating": 1754,
+      "movement": -28,
+      "formScore": 20,
       "qualification": "unknown",
-      "lastMatchDate": "2026-10-04",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Portugal",
+          "score": "2-3",
+          "result": "L"
+        },
+        {
+          "date": "2026-11-14",
+          "opponent": "Norway",
+          "score": "1-3",
+          "result": "L"
+        },
         {
           "date": "2026-10-04",
           "opponent": "Denmark",
@@ -1524,30 +1536,30 @@
           "opponent": "Ghana",
           "score": "1-1",
           "result": "D"
-        },
-        {
-          "date": "2026-03-31",
-          "opponent": "Northern Ireland",
-          "score": "1-1",
-          "result": "D"
-        },
-        {
-          "date": "2026-03-26",
-          "opponent": "Bosnia and Herzegovina",
-          "score": "1-1",
-          "result": "D"
         }
       ]
     },
     "chi": {
       "name": "Chile",
-      "rating": 1813,
-      "previousRating": 1770,
-      "movement": 43,
-      "formScore": 60,
+      "rating": 1815,
+      "previousRating": 1800,
+      "movement": 15,
+      "formScore": 43,
       "qualification": "unknown",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Colombia",
+          "score": "0-0",
+          "result": "D"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Colombia",
+          "score": "0-1",
+          "result": "L"
+        },
         {
           "date": "2026-10-06",
           "opponent": "Mexico",
@@ -1583,30 +1595,30 @@
           "opponent": "New Zealand",
           "score": "1-4",
           "result": "L"
-        },
-        {
-          "date": "2026-03-27",
-          "opponent": "Cape Verde",
-          "score": "4-2",
-          "result": "W"
-        },
-        {
-          "date": "2025-11-18",
-          "opponent": "Peru",
-          "score": "2-1",
-          "result": "W"
         }
       ]
     },
     "srb": {
       "name": "Serbia",
-      "rating": 1753,
-      "previousRating": 1870,
-      "movement": -117,
-      "formScore": 20,
+      "rating": 1724,
+      "previousRating": 1833,
+      "movement": -109,
+      "formScore": 10,
       "qualification": "unknown",
-      "lastMatchDate": "2026-10-04",
+      "lastMatchDate": "2026-11-16",
       "recent": [
+        {
+          "date": "2026-11-16",
+          "opponent": "Greece",
+          "score": "0-1",
+          "result": "L"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Germany",
+          "score": "1-3",
+          "result": "L"
+        },
         {
           "date": "2026-10-04",
           "opponent": "Netherlands",
@@ -1642,30 +1654,30 @@
           "opponent": "Cape Verde",
           "score": "0-3",
           "result": "L"
-        },
-        {
-          "date": "2026-03-31",
-          "opponent": "Saudi Arabia",
-          "score": "2-1",
-          "result": "W"
-        },
-        {
-          "date": "2026-03-27",
-          "opponent": "Spain",
-          "score": "0-3",
-          "result": "L"
         }
       ]
     },
     "tun": {
       "name": "Tunisia",
-      "rating": 1634,
-      "previousRating": 1753,
-      "movement": -119,
-      "formScore": 23,
+      "rating": 1590,
+      "previousRating": 1760,
+      "movement": -170,
+      "formScore": 13,
       "qualification": "qualified",
-      "lastMatchDate": "2026-09-28",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Libya",
+          "score": "1-1",
+          "result": "D"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Libya",
+          "score": "0-2",
+          "result": "L"
+        },
         {
           "date": "2026-09-28",
           "opponent": "Botswana",
@@ -1701,30 +1713,30 @@
           "opponent": "Belgium",
           "score": "0-5",
           "result": "L"
-        },
-        {
-          "date": "2026-06-01",
-          "opponent": "Austria",
-          "score": "0-1",
-          "result": "L"
-        },
-        {
-          "date": "2026-03-31",
-          "opponent": "Canada",
-          "score": "0-0",
-          "result": "D"
         }
       ]
     },
     "cmr": {
       "name": "Cameroon",
-      "rating": 1733,
-      "previousRating": 1688,
-      "movement": 46,
-      "formScore": 67,
+      "rating": 1748,
+      "previousRating": 1664,
+      "movement": 84,
+      "formScore": 73,
       "qualification": "unknown",
-      "lastMatchDate": "2026-10-03",
+      "lastMatchDate": "2026-11-16",
       "recent": [
+        {
+          "date": "2026-11-16",
+          "opponent": "Namibia",
+          "score": "3-0",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-12",
+          "opponent": "Namibia",
+          "score": "2-0",
+          "result": "W"
+        },
         {
           "date": "2026-10-03",
           "opponent": "Ivory Coast",
@@ -1760,30 +1772,30 @@
           "opponent": "Morocco",
           "score": "0-2",
           "result": "L"
-        },
-        {
-          "date": "2026-01-04",
-          "opponent": "South Africa",
-          "score": "2-1",
-          "result": "W"
-        },
-        {
-          "date": "2025-12-31",
-          "opponent": "Mozambique",
-          "score": "2-1",
-          "result": "W"
         }
       ]
     },
     "gha": {
       "name": "Ghana",
-      "rating": 1624,
-      "previousRating": 1609,
-      "movement": 15,
-      "formScore": 17,
+      "rating": 1627,
+      "previousRating": 1630,
+      "movement": -3,
+      "formScore": 37,
       "qualification": "qualified",
-      "lastMatchDate": "2026-09-29",
+      "lastMatchDate": "2026-11-16",
       "recent": [
+        {
+          "date": "2026-11-16",
+          "opponent": "Somalia",
+          "score": "1-0",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-12",
+          "opponent": "Somalia",
+          "score": "2-0",
+          "result": "W"
+        },
         {
           "date": "2026-09-29",
           "opponent": "Gambia",
@@ -1819,30 +1831,30 @@
           "opponent": "Panama",
           "score": "1-0",
           "result": "W"
-        },
-        {
-          "date": "2026-06-02",
-          "opponent": "Wales",
-          "score": "1-1",
-          "result": "D"
-        },
-        {
-          "date": "2026-05-22",
-          "opponent": "Mexico",
-          "score": "0-2",
-          "result": "L"
         }
       ]
     },
     "nga": {
       "name": "Nigeria",
-      "rating": 1826,
-      "previousRating": 1700,
-      "movement": 126,
+      "rating": 1815,
+      "previousRating": 1747,
+      "movement": 68,
       "formScore": 53,
       "qualification": "unknown",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Tanzania",
+          "score": "0-0",
+          "result": "D"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Tanzania",
+          "score": "3-1",
+          "result": "W"
+        },
         {
           "date": "2026-10-06",
           "opponent": "Russia",
@@ -1878,30 +1890,30 @@
           "opponent": "Jamaica",
           "score": "3-0",
           "result": "W"
-        },
-        {
-          "date": "2026-05-26",
-          "opponent": "Zimbabwe",
-          "score": "2-0",
-          "result": "W"
-        },
-        {
-          "date": "2026-03-31",
-          "opponent": "Jordan",
-          "score": "2-2",
-          "result": "D"
         }
       ]
     },
     "aus": {
       "name": "Australia",
-      "rating": 1898,
-      "previousRating": 1919,
-      "movement": -21,
-      "formScore": 43,
+      "rating": 1883,
+      "previousRating": 1908,
+      "movement": -25,
+      "formScore": 33,
       "qualification": "qualified",
-      "lastMatchDate": "2026-09-29",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Jordan",
+          "score": "0-2",
+          "result": "L"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Qatar",
+          "score": "3-0",
+          "result": "W"
+        },
         {
           "date": "2026-09-29",
           "opponent": "Brazil",
@@ -1937,30 +1949,30 @@
           "opponent": "Turkey",
           "score": "2-0",
           "result": "W"
-        },
-        {
-          "date": "2026-06-06",
-          "opponent": "Switzerland",
-          "score": "1-1",
-          "result": "D"
-        },
-        {
-          "date": "2026-05-30",
-          "opponent": "Mexico",
-          "score": "0-1",
-          "result": "L"
         }
       ]
     },
     "cze": {
       "name": "Czech Republic",
-      "rating": 1730,
-      "previousRating": 1818,
-      "movement": -88,
-      "formScore": 27,
+      "rating": 1719,
+      "previousRating": 1787,
+      "movement": -68,
+      "formScore": 13,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-15",
       "recent": [
+        {
+          "date": "2026-11-15",
+          "opponent": "Croatia",
+          "score": "1-2",
+          "result": "L"
+        },
+        {
+          "date": "2026-11-12",
+          "opponent": "Spain",
+          "score": "0-2",
+          "result": "L"
+        },
         {
           "date": "2026-10-06",
           "opponent": "England",
@@ -1996,30 +2008,30 @@
           "opponent": "South Africa",
           "score": "1-1",
           "result": "D"
-        },
-        {
-          "date": "2026-06-11",
-          "opponent": "South Korea",
-          "score": "1-2",
-          "result": "L"
-        },
-        {
-          "date": "2026-06-04",
-          "opponent": "Guatemala",
-          "score": "5-1",
-          "result": "W"
         }
       ]
     },
     "sco": {
       "name": "Scotland",
-      "rating": 1792,
-      "previousRating": 1798,
-      "movement": -6,
+      "rating": 1788,
+      "previousRating": 1813,
+      "movement": -24,
       "formScore": 43,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-16",
       "recent": [
+        {
+          "date": "2026-11-16",
+          "opponent": "Switzerland",
+          "score": "0-4",
+          "result": "L"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "North Macedonia",
+          "score": "2-1",
+          "result": "W"
+        },
         {
           "date": "2026-10-06",
           "opponent": "Slovenia",
@@ -2055,30 +2067,30 @@
           "opponent": "Morocco",
           "score": "0-1",
           "result": "L"
-        },
-        {
-          "date": "2026-06-13",
-          "opponent": "Haiti",
-          "score": "1-0",
-          "result": "W"
-        },
-        {
-          "date": "2026-06-06",
-          "opponent": "Bolivia",
-          "score": "4-0",
-          "result": "W"
         }
       ]
     },
     "par": {
       "name": "Paraguay",
-      "rating": 1924,
-      "previousRating": 1922,
-      "movement": 2,
-      "formScore": 57,
+      "rating": 1945,
+      "previousRating": 1905,
+      "movement": 40,
+      "formScore": 67,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-02",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Japan",
+          "score": "2-1",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Singapore",
+          "score": "4-1",
+          "result": "W"
+        },
         {
           "date": "2026-10-02",
           "opponent": "Colombia",
@@ -2114,30 +2126,30 @@
           "opponent": "Turkey",
           "score": "1-0",
           "result": "W"
-        },
-        {
-          "date": "2026-06-12",
-          "opponent": "United States",
-          "score": "1-4",
-          "result": "L"
-        },
-        {
-          "date": "2026-06-05",
-          "opponent": "Nicaragua",
-          "score": "4-0",
-          "result": "W"
         }
       ]
     },
     "can": {
       "name": "Canada",
-      "rating": 1851,
-      "previousRating": 1907,
-      "movement": -57,
-      "formScore": 57,
+      "rating": 1876,
+      "previousRating": 1901,
+      "movement": -25,
+      "formScore": 63,
       "qualification": "host",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-16",
       "recent": [
+        {
+          "date": "2026-11-16",
+          "opponent": "Guatemala",
+          "score": "4-1",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Guatemala",
+          "score": "3-2",
+          "result": "W"
+        },
         {
           "date": "2026-10-06",
           "opponent": "United States",
@@ -2173,30 +2185,30 @@
           "opponent": "Switzerland",
           "score": "1-2",
           "result": "L"
-        },
-        {
-          "date": "2026-06-18",
-          "opponent": "Qatar",
-          "score": "6-0",
-          "result": "W"
-        },
-        {
-          "date": "2026-06-12",
-          "opponent": "Bosnia and Herzegovina",
-          "score": "1-1",
-          "result": "D"
         }
       ]
     },
     "tur": {
       "name": "Turkey",
-      "rating": 1838,
-      "previousRating": 1893,
-      "movement": -55,
-      "formScore": 40,
+      "rating": 1820,
+      "previousRating": 1922,
+      "movement": -101,
+      "formScore": 20,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-05",
+      "lastMatchDate": "2026-11-15",
       "recent": [
+        {
+          "date": "2026-11-15",
+          "opponent": "France",
+          "score": "1-2",
+          "result": "L"
+        },
+        {
+          "date": "2026-11-12",
+          "opponent": "Belgium",
+          "score": "1-2",
+          "result": "L"
+        },
         {
           "date": "2026-10-05",
           "opponent": "Italy",
@@ -2232,30 +2244,30 @@
           "opponent": "Paraguay",
           "score": "0-1",
           "result": "L"
-        },
-        {
-          "date": "2026-06-13",
-          "opponent": "Australia",
-          "score": "0-2",
-          "result": "L"
-        },
-        {
-          "date": "2026-06-06",
-          "opponent": "Venezuela",
-          "score": "2-1",
-          "result": "W"
         }
       ]
     },
     "ksa": {
       "name": "Saudi Arabia",
-      "rating": 1739,
-      "previousRating": 1705,
-      "movement": 34,
-      "formScore": 63,
+      "rating": 1745,
+      "previousRating": 1713,
+      "movement": 31,
+      "formScore": 60,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Uzbekistan",
+          "score": "1-2",
+          "result": "L"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "South Korea",
+          "score": "3-2",
+          "result": "W"
+        },
         {
           "date": "2026-10-06",
           "opponent": "United Arab Emirates",
@@ -2291,30 +2303,30 @@
           "opponent": "Cape Verde",
           "score": "0-0",
           "result": "D"
-        },
-        {
-          "date": "2026-06-21",
-          "opponent": "Spain",
-          "score": "0-4",
-          "result": "L"
-        },
-        {
-          "date": "2026-06-15",
-          "opponent": "Uruguay",
-          "score": "1-1",
-          "result": "D"
         }
       ]
     },
     "qat": {
       "name": "Qatar",
-      "rating": 1585,
-      "previousRating": 1624,
-      "movement": -38,
+      "rating": 1568,
+      "previousRating": 1629,
+      "movement": -61,
       "formScore": 33,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-03",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "South Korea",
+          "score": "0-1",
+          "result": "L"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Australia",
+          "score": "0-3",
+          "result": "L"
+        },
         {
           "date": "2026-10-03",
           "opponent": "Saudi Arabia",
@@ -2350,30 +2362,30 @@
           "opponent": "Canada",
           "score": "0-6",
           "result": "L"
-        },
-        {
-          "date": "2026-06-13",
-          "opponent": "Switzerland",
-          "score": "1-1",
-          "result": "D"
-        },
-        {
-          "date": "2026-06-06",
-          "opponent": "El Salvador",
-          "score": "0-0",
-          "result": "D"
         }
       ]
     },
     "nor": {
       "name": "Norway",
-      "rating": 1970,
-      "previousRating": 1922,
-      "movement": 48,
+      "rating": 2004,
+      "previousRating": 1976,
+      "movement": 27,
       "formScore": 50,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-04",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Denmark",
+          "score": "3-2",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-14",
+          "opponent": "Wales",
+          "score": "3-1",
+          "result": "W"
+        },
         {
           "date": "2026-10-04",
           "opponent": "Portugal",
@@ -2409,30 +2421,30 @@
           "opponent": "Brazil",
           "score": "2-1",
           "result": "W"
-        },
-        {
-          "date": "2026-06-30",
-          "opponent": "Ivory Coast",
-          "score": "2-1",
-          "result": "W"
-        },
-        {
-          "date": "2026-06-26",
-          "opponent": "France",
-          "score": "1-4",
-          "result": "L"
         }
       ]
     },
     "ukr": {
       "name": "Ukraine",
-      "rating": 1786,
-      "previousRating": 1837,
-      "movement": -51,
+      "rating": 1782,
+      "previousRating": 1865,
+      "movement": -83,
       "formScore": 43,
       "qualification": "unknown",
-      "lastMatchDate": "2026-10-05",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Georgia",
+          "score": "1-0",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-14",
+          "opponent": "Northern Ireland",
+          "score": "0-1",
+          "result": "L"
+        },
         {
           "date": "2026-10-05",
           "opponent": "Hungary",
@@ -2468,30 +2480,30 @@
           "opponent": "Poland",
           "score": "2-0",
           "result": "W"
-        },
-        {
-          "date": "2026-03-31",
-          "opponent": "Albania",
-          "score": "1-0",
-          "result": "W"
-        },
-        {
-          "date": "2026-03-26",
-          "opponent": "Sweden",
-          "score": "1-3",
-          "result": "L"
         }
       ]
     },
     "alg": {
       "name": "Algeria",
-      "rating": 1849,
-      "previousRating": 1805,
-      "movement": 44,
-      "formScore": 60,
+      "rating": 1795,
+      "previousRating": 1813,
+      "movement": -19,
+      "formScore": 57,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Togo",
+          "score": "0-3",
+          "result": "L"
+        },
+        {
+          "date": "2026-11-14",
+          "opponent": "Togo",
+          "score": "1-0",
+          "result": "W"
+        },
         {
           "date": "2026-10-06",
           "opponent": "Niger",
@@ -2527,30 +2539,30 @@
           "opponent": "Jordan",
           "score": "2-1",
           "result": "W"
-        },
-        {
-          "date": "2026-06-16",
-          "opponent": "Argentina",
-          "score": "0-3",
-          "result": "L"
-        },
-        {
-          "date": "2026-06-10",
-          "opponent": "Bolivia",
-          "score": "4-0",
-          "result": "W"
         }
       ]
     },
     "irn": {
       "name": "Iran",
-      "rating": 1865,
-      "previousRating": 1911,
-      "movement": -45,
-      "formScore": 43,
+      "rating": 1870,
+      "previousRating": 1895,
+      "movement": -25,
+      "formScore": 53,
       "qualification": "qualified",
-      "lastMatchDate": "2026-09-29",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Iraq",
+          "score": "1-1",
+          "result": "D"
+        },
+        {
+          "date": "2026-11-14",
+          "opponent": "Palestine",
+          "score": "2-0",
+          "result": "W"
+        },
         {
           "date": "2026-09-29",
           "opponent": "Russia",
@@ -2586,30 +2598,30 @@
           "opponent": "Mali",
           "score": "2-0",
           "result": "W"
-        },
-        {
-          "date": "2026-05-29",
-          "opponent": "Gambia",
-          "score": "3-1",
-          "result": "W"
-        },
-        {
-          "date": "2026-03-31",
-          "opponent": "Costa Rica",
-          "score": "5-0",
-          "result": "W"
         }
       ]
     },
     "egy": {
       "name": "Egypt",
-      "rating": 1831,
-      "previousRating": 1779,
-      "movement": 52,
-      "formScore": 43,
+      "rating": 1822,
+      "previousRating": 1763,
+      "movement": 60,
+      "formScore": 47,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-04",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Malawi",
+          "score": "0-0",
+          "result": "D"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Malawi",
+          "score": "5-0",
+          "result": "W"
+        },
         {
           "date": "2026-10-04",
           "opponent": "South Africa",
@@ -2645,30 +2657,30 @@
           "opponent": "Iran",
           "score": "1-1",
           "result": "D"
-        },
-        {
-          "date": "2026-06-21",
-          "opponent": "New Zealand",
-          "score": "3-1",
-          "result": "W"
-        },
-        {
-          "date": "2026-06-15",
-          "opponent": "Belgium",
-          "score": "1-1",
-          "result": "D"
         }
       ]
     },
     "civ": {
       "name": "Ivory Coast",
-      "rating": 1839,
-      "previousRating": 1712,
-      "movement": 127,
-      "formScore": 70,
+      "rating": 1836,
+      "previousRating": 1716,
+      "movement": 120,
+      "formScore": 63,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-03",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Gambia",
+          "score": "2-2",
+          "result": "D"
+        },
+        {
+          "date": "2026-11-12",
+          "opponent": "Gambia",
+          "score": "2-1",
+          "result": "W"
+        },
         {
           "date": "2026-10-03",
           "opponent": "Cameroon",
@@ -2704,30 +2716,30 @@
           "opponent": "Germany",
           "score": "1-2",
           "result": "L"
-        },
-        {
-          "date": "2026-06-14",
-          "opponent": "Ecuador",
-          "score": "1-0",
-          "result": "W"
-        },
-        {
-          "date": "2026-06-04",
-          "opponent": "France",
-          "score": "2-1",
-          "result": "W"
         }
       ]
     },
     "rsa": {
       "name": "South Africa",
-      "rating": 1726,
-      "previousRating": 1680,
-      "movement": 46,
-      "formScore": 57,
+      "rating": 1716,
+      "previousRating": 1682,
+      "movement": 34,
+      "formScore": 60,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-04",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Kenya",
+          "score": "2-1",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Kenya",
+          "score": "2-2",
+          "result": "D"
+        },
         {
           "date": "2026-10-04",
           "opponent": "Egypt",
@@ -2763,30 +2775,30 @@
           "opponent": "Czech Republic",
           "score": "1-1",
           "result": "D"
-        },
-        {
-          "date": "2026-06-11",
-          "opponent": "Mexico",
-          "score": "0-2",
-          "result": "L"
-        },
-        {
-          "date": "2026-06-06",
-          "opponent": "Jamaica",
-          "score": "1-0",
-          "result": "W"
         }
       ]
     },
     "ven": {
       "name": "Venezuela",
-      "rating": 1824,
-      "previousRating": 1803,
-      "movement": 21,
-      "formScore": 40,
+      "rating": 1807,
+      "previousRating": 1814,
+      "movement": -7,
+      "formScore": 30,
       "qualification": "unknown",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Russia",
+          "score": "0-2",
+          "result": "L"
+        },
+        {
+          "date": "2026-11-14",
+          "opponent": "Basque Country",
+          "score": "0-1",
+          "result": "L"
+        },
         {
           "date": "2026-10-06",
           "opponent": "Jordan",
@@ -2822,30 +2834,30 @@
           "opponent": "Uzbekistan",
           "score": "0-0",
           "result": "D"
-        },
-        {
-          "date": "2026-03-27",
-          "opponent": "Trinidad and Tobago",
-          "score": "4-1",
-          "result": "W"
-        },
-        {
-          "date": "2025-11-18",
-          "opponent": "Canada",
-          "score": "0-2",
-          "result": "L"
         }
       ]
     },
     "cri": {
       "name": "Costa Rica",
-      "rating": 1724,
-      "previousRating": 1796,
-      "movement": -71,
-      "formScore": 27,
+      "rating": 1719,
+      "previousRating": 1775,
+      "movement": -56,
+      "formScore": 23,
       "qualification": "unknown",
-      "lastMatchDate": "2026-10-04",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Argentina",
+          "score": "0-7",
+          "result": "L"
+        },
+        {
+          "date": "2026-11-13",
+          "opponent": "Ecuador",
+          "score": "0-2",
+          "result": "L"
+        },
         {
           "date": "2026-10-04",
           "opponent": "Haiti",
@@ -2881,30 +2893,30 @@
           "opponent": "Colombia",
           "score": "1-3",
           "result": "L"
-        },
-        {
-          "date": "2026-03-31",
-          "opponent": "Iran",
-          "score": "0-5",
-          "result": "L"
-        },
-        {
-          "date": "2026-03-27",
-          "opponent": "Jordan",
-          "score": "2-2",
-          "result": "D"
         }
       ]
     },
     "pan": {
       "name": "Panama",
-      "rating": 1771,
-      "previousRating": 1859,
-      "movement": -88,
-      "formScore": 33,
+      "rating": 1783,
+      "previousRating": 1867,
+      "movement": -83,
+      "formScore": 37,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-05",
+      "lastMatchDate": "2026-11-15",
       "recent": [
+        {
+          "date": "2026-11-15",
+          "opponent": "Curaçao",
+          "score": "2-0",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-12",
+          "opponent": "Curaçao",
+          "score": "0-0",
+          "result": "D"
+        },
         {
           "date": "2026-10-05",
           "opponent": "Ecuador",
@@ -2940,30 +2952,30 @@
           "opponent": "Ghana",
           "score": "0-1",
           "result": "L"
-        },
-        {
-          "date": "2026-06-06",
-          "opponent": "Bosnia and Herzegovina",
-          "score": "1-1",
-          "result": "D"
-        },
-        {
-          "date": "2026-06-03",
-          "opponent": "Dominican Republic",
-          "score": "4-2",
-          "result": "W"
         }
       ]
     },
     "uzb": {
       "name": "Uzbekistan",
-      "rating": 1750,
-      "previousRating": 1828,
-      "movement": -78,
-      "formScore": 33,
+      "rating": 1751,
+      "previousRating": 1844,
+      "movement": -93,
+      "formScore": 30,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Saudi Arabia",
+          "score": "2-1",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-12",
+          "opponent": "Russia",
+          "score": "2-3",
+          "result": "L"
+        },
         {
           "date": "2026-10-06",
           "opponent": "South Korea",
@@ -2999,30 +3011,24 @@
           "opponent": "Colombia",
           "score": "1-3",
           "result": "L"
-        },
-        {
-          "date": "2026-06-08",
-          "opponent": "Netherlands",
-          "score": "1-2",
-          "result": "L"
-        },
-        {
-          "date": "2026-06-01",
-          "opponent": "Canada",
-          "score": "0-2",
-          "result": "L"
         }
       ]
     },
     "jor": {
       "name": "Jordan",
-      "rating": 1714,
-      "previousRating": 1755,
-      "movement": -40,
-      "formScore": 13,
+      "rating": 1742,
+      "previousRating": 1727,
+      "movement": 15,
+      "formScore": 23,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-06",
+      "lastMatchDate": "2026-11-17",
       "recent": [
+        {
+          "date": "2026-11-17",
+          "opponent": "Australia",
+          "score": "2-0",
+          "result": "W"
+        },
         {
           "date": "2026-10-06",
           "opponent": "Venezuela",
@@ -3064,24 +3070,30 @@
           "opponent": "Switzerland",
           "score": "1-4",
           "result": "L"
-        },
-        {
-          "date": "2026-03-31",
-          "opponent": "Nigeria",
-          "score": "2-2",
-          "result": "D"
         }
       ]
     },
     "nzl": {
       "name": "New Zealand",
-      "rating": 1698,
-      "previousRating": 1776,
-      "movement": -78,
-      "formScore": 30,
+      "rating": 1703,
+      "previousRating": 1773,
+      "movement": -70,
+      "formScore": 40,
       "qualification": "qualified",
-      "lastMatchDate": "2026-10-05",
+      "lastMatchDate": "2026-11-15",
       "recent": [
+        {
+          "date": "2026-11-15",
+          "opponent": "India",
+          "score": "3-0",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-12",
+          "opponent": "India",
+          "score": "5-0",
+          "result": "W"
+        },
         {
           "date": "2026-10-05",
           "opponent": "Japan",
@@ -3116,18 +3128,6 @@
           "date": "2026-06-21",
           "opponent": "Egypt",
           "score": "1-3",
-          "result": "L"
-        },
-        {
-          "date": "2026-06-15",
-          "opponent": "Iran",
-          "score": "2-2",
-          "result": "D"
-        },
-        {
-          "date": "2026-06-06",
-          "opponent": "England",
-          "score": "0-1",
           "result": "L"
         }
       ]
